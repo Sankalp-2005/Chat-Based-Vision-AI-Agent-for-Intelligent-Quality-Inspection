@@ -1,0 +1,29 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+.runtime/
+tmph1wg9hdn/
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# Generated models and local datasets
+*.keras
+cnn.keras
+/datasets
+/dataconnect
+
+# Service Account Key
+serviceAccountKey.json
